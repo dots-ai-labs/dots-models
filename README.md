@@ -13,7 +13,7 @@ Catalog snapshot: 448 models · 57 providers · December 21, 2026
 
 Every model in the catalog is available to every holder, on the same terms.
 
-There are no holder tiers in the catalog, no models locked behind a larger balance, and no per-model pricing for users. Inference is free for holders of at least 1 $DOTs. The only pacing is the shared per-wallet rate limit described in [dots-app/docs/access.md](https://github.com/dots-ai-labs/dots-app/blob/main/docs/access.md).
+There are no holder tiers in the catalog, no models locked behind a larger balance, and no per-model pricing for users. Inference is free for holders of at least 1 $DOTs. Free means free: there are no per-wallet usage caps. Access is the holder gate described in [docs-app/docs/access.md](https://github.com/dots-ai-labs/dots-app/blob/main/docs/access.md).
 
 ## How the catalog is organized
 
