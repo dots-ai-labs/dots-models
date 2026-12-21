@@ -7,7 +7,7 @@ The model catalog of DOTs, kept as a public record.
 
 The DOTs catalog at [dots.pm](https://dots.pm) carries 448 models from 57 providers. This repository is the public record of that catalog: how it is organized, the provider groups with their live counts, the full list of models by their application names, and the rules under which models are added and removed.
 
-Counts and names on this page were verified against the live API (`GET https://dots.pm/v1/models`) and the application catalog on December 20, 2026.
+Catalog snapshot: 448 models · 57 providers · December 21, 2026
 
 ## Equal access
 
